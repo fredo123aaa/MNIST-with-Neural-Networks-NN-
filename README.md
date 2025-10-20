@@ -74,7 +74,7 @@ You can install them using `pip` (or `conda`). For example:
 pip install numpy matplotlib tensorflow scikit-learn jupyter
 ```
 
-If you use a `requirements.txt` file, you can do:
+You can also use the `requirements.txt` file, you can do:
 
 ```bash
 pip install -r requirements.txt

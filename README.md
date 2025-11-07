@@ -136,7 +136,7 @@ You should include in the notebook:
 
 ## Future Work
 
-Some ideas you could extend:
+Some ideas to extend this repo in the future:
 
 - Try convolutional autoencoders (CNN-based)  
 - Experiment on more challenging datasets (e.g. CIFAR, Fashion-MNIST)  
